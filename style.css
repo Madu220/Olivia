@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    background-color:rgb(119, 103, 185);
+}
+
+
+header {
+    background-color:rgb(28, 25, 73);
+    height: 50px;
+    padding-top: 25px;
+
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 40px;
+    padding-right: 40px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+nav a {
+    color: aliceblue;
+    font-size: 20px;
+    text-decoration: none;
+    font-size: larger;
+}
+
+nav a:hover {
+    color: blue;
+}
+
+div {
+    font-family: 'Courier New', Courier, monospace;
+    color: rgba(255, 255, 255, 0.849);;
+}
+
+button {
+    color: rgb(255, 255, 255);
+    background-color: rgb(28, 25, 73);
+    border: none;
+    border-radius: 20px;
+    height: 40px;
+    width: 80px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+button:hover {
+    background-color: rgb(59, 50, 92);
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px 35px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+h1 {
+    color: aliceblue;
+    font-family: 'Courier New', Courier, monospace;
+}
